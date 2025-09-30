@@ -149,7 +149,7 @@ function confirmLogout() {
     showNotification('Logging out...', 'info');
     setTimeout(() => {
         console.log('User logged out');
-        window.location.href = 'landing.html';
+        window.location.href = 'index.html';
     }, 1500);
 }
 
